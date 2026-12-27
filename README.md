@@ -2,7 +2,7 @@
 
 โหลดเกม: https://github.com/diaryarale-bit/destiny-tale/releases/latest
 
-เกมเวอร์ชันทดสอบ เล่นคนเดียวได้ ยังเล่นด้วยกันผ่านเน็ตไม่ได้
+เกมเวอร์ชันทดสอบ เล่นด้วยกันผ่านเน็ตได้แล้วตอนที่ห้องเปิดอยู่ ถ้าหน้าแรกขึ้น Server Offline แปลว่าห้องยังไม่เปิด
 
 วิธีเล่น:
 1. โหลด DestinyTale-Launcher.zip
