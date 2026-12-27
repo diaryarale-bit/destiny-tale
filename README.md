@@ -1,1 +1,19 @@
-# destiny-tale
+# Destiny Tale Online
+
+โหลดเกม: https://github.com/diaryarale-bit/destiny-tale/releases/latest
+
+เกมเวอร์ชันทดสอบ เล่นคนเดียวได้ ยังเล่นด้วยกันผ่านเน็ตไม่ได้
+
+วิธีเล่น:
+1. โหลด DestinyTale-Launcher.zip
+2. แตกไฟล์ไว้ในโฟลเดอร์ที่มีที่ว่างอย่างน้อย 5 GB
+3. เปิด DestinyTale.exe แล้วรอโหลดเกมครั้งแรก (ประมาณ 1.4 GB)
+4. กดเริ่มเกม
+
+ถ้าเปิดเกมไม่ได้ ให้ลง Microsoft Visual C++ (x64) ก่อน: https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+
+ไฟล์อื่นในหน้านี้ตัวเกมโหลดเอง ไม่ต้องกดโหลดเอง
+
+**Credits**
+- Visual effects: "Mixed VFX" by G.G., from Fab (fab.com), licensed under Creative Commons Attribution (CC BY), textures modified.
+- Warp gate model: "The Arcane Gateway", from Meshy (meshy.ai).
