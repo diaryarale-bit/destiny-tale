@@ -19,6 +19,7 @@
 **Credits**
 - Visual effects: "Mixed VFX" by G.G., from Fab (fab.com), licensed under Creative Commons Attribution (CC BY), textures modified.
 - Warp gate model: "The Arcane Gateway" by frostyglade, from Meshy Community, CC0.
+- Dungeon gate model: "The Verdant Portal" by Esme Drake, from Meshy Community, CC0, modified.
 - Dumbii Fox model: "Amber Starling" by np0147258, from Meshy Community, CC0, modified.
 - Bakery model: "Rustic Hearthside Bakery Cottage" by ZestyBoulder, from Meshy Community, CC0, modified.
 - Greshy model: "Cute Forest Creature Character" by Colton Vance, from Meshy Community, CC0, modified.
