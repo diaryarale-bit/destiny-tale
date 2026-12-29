@@ -7,7 +7,7 @@
 วิธีเล่น:
 1. โหลด DestinyTale-Launcher.zip
 2. แตกไฟล์ไว้ในโฟลเดอร์ที่มีที่ว่างอย่างน้อย 5 GB
-3. เปิด DestinyTale.exe แล้วรอโหลดเกมครั้งแรก (ประมาณ 1.5 GB)
+3. เปิด DestinyTale.exe แล้วรอโหลดเกมครั้งแรก (ประมาณ 1.6 GB)
 4. กดเริ่มเกม
 
 เปิดเกมครั้งแรก Windows อาจถามขอติดตั้งโปรแกรมของ Microsoft 1-2 ครั้ง กดอนุญาตได้เลย จำเป็นต้องมีเพื่อเปิดเกม
@@ -23,4 +23,6 @@
 - Bakery model: "Rustic Hearthside Bakery Cottage" by ZestyBoulder, from Meshy Community, CC0, modified.
 - Greshy model: "Cute Forest Creature Character" by Colton Vance, from Meshy Community, CC0, modified.
 - Cherbii model: "furry" by 202405151, from Meshy Community, CC0, modified.
+- BeeMoon model: untitled model by sasdswsesq, from Meshy Community, CC0, modified.
+- GassGhost model: "Ice Wisp" by shonhay, from Meshy Community, CC0, modified.
 - Some 3D models were made with Meshy (https://www.meshy.ai), CC BY 4.0 where that applies, modified.
