@@ -26,4 +26,5 @@
 - Cherbii model: "furry" by 202405151, from Meshy Community, CC0, modified.
 - BeeMoon model: untitled model by sasdswsesq, from Meshy Community, CC0, modified.
 - GassGhost model: "Ice Wisp" by shonhay, from Meshy Community, CC0, modified.
+- Tiny Grint model: "Moru" by guiyeager2, from Meshy Community, CC0, modified.
 - Some 3D models were made with Meshy (https://www.meshy.ai), CC BY 4.0 where that applies, modified.
